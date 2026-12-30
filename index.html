@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Insight Excavation | Sales Page Copywriting</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap');
+
+  :root{
+    --bg:#0B0B0A;
+    --bg-alt:#151412;
+    --ink:#F0EDE5;
+    --ink-dim:#A69F8E;
+    --gold:#C9A227;
+    --gold-soft:#E4C558;
+    --gold-deep:#8A6E14;
+    --line:#2A2823;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px; margin:0 auto; padding:0 24px;}
+
+  .tag{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Inter', sans-serif; font-size:11.5px; letter-spacing:2.5px;
+    text-transform:uppercase; color:var(--gold); font-weight:500; margin-bottom:18px;
+  }
+  .tag::before{content:''; width:16px; height:1px; background:var(--gold);}
+
+  section{padding:52px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+
+  h1{
+    font-family:'EB Garamond', serif; font-size:36px; font-weight:500;
+    letter-spacing:-0.2px; line-height:1.3; color:var(--ink); margin-bottom:20px;
+  }
+  h2{
+    font-family:'EB Garamond', serif; font-size:29px; font-weight:500;
+    letter-spacing:-0.1px; line-height:1.35; color:var(--ink); margin-bottom:16px;
+  }
+  h3{font-family:'EB Garamond', serif; font-size:21px; font-weight:600; color:var(--gold-soft); margin-bottom:10px;}
+  p{color:var(--ink-dim); font-size:16px; margin-bottom:14px;}
+  strong{color:var(--ink); font-weight:600;}
+
+  .strike{
+    text-decoration:line-through; text-decoration-color:var(--gold-deep);
+    text-decoration-thickness:1.5px; color:var(--ink-dim); opacity:0.55;
+  }
+  .found{
+    background:var(--gold); padding:1px 6px; color:var(--bg); font-weight:600; border-radius:1px;
+  }
+
+  .hero{padding-top:44px;}
+  .hero .rewrite-block{
+    margin:24px 0 32px; padding:20px 22px; background:var(--bg-alt);
+    border-left:2px solid var(--gold); border-radius:1px;
+  }
+  .hero .rewrite-block .strike{display:block; font-size:15px; margin-bottom:8px;}
+  .hero .rewrite-block .arrow-in{
+    font-family:'Inter', sans-serif; font-size:11px; color:var(--gold);
+    text-transform:uppercase; letter-spacing:1.5px; margin-bottom:6px;
+  }
+  .hero .rewrite-block .revealed{font-family:'EB Garamond', serif; font-size:21px; font-weight:600; color:var(--ink);}
+
+  .btn{
+    display:block; text-align:center; text-decoration:none;
+    padding:16px 22px; font-weight:600; font-size:14.5px;
+    letter-spacing:0.8px; text-transform:uppercase; border-radius:1px;
+    background:var(--gold); color:var(--bg); margin-top:6px;
+  }
+  .btn-outline{
+    display:block; text-align:center; text-decoration:none;
+    padding:15px 22px; font-weight:600; font-size:13.5px;
+    letter-spacing:0.5px; text-transform:uppercase;
+    border:1px solid var(--gold); color:var(--gold-soft); border-radius:1px; margin-top:10px;
+  }
+
+  .bullets{list-style:none; margin-top:8px;}
+  .bullets li{
+    display:flex; gap:14px; padding:16px 0; border-top:1px solid var(--line);
+    color:var(--ink); font-size:15.5px;
+  }
+  .bullets li:last-child{border-bottom:1px solid var(--line);}
+  .bullets li .mark{font-family:'EB Garamond', serif; color:var(--gold); font-weight:600; flex-shrink:0; font-size:18px;}
+
+  .mechanism-box{
+    background:var(--bg-alt); border:1px solid var(--line); border-radius:2px;
+    padding:26px 22px; margin-top:18px;
+  }
+  .mechanism-box .tag{margin-bottom:12px;}
+  .mechanism-box p{color:var(--ink); margin-bottom:12px;}
+  .mechanism-box p:last-child{margin-bottom:0;}
+
+  .case{
+    border:1px solid var(--line); background:var(--bg-alt); border-radius:2px;
+    padding:20px 20px 22px; margin-bottom:14px; position:relative;
+  }
+  .case .case-num{
+    font-family:'Inter', sans-serif; font-size:11px; color:var(--gold);
+    letter-spacing:2px; text-transform:uppercase; margin-bottom:6px;
+  }
+  .case h4{font-family:'EB Garamond', serif; font-size:19px; font-weight:600; color:var(--ink); margin-bottom:2px;}
+  .case .niche{font-size:13px; color:var(--ink-dim); margin-bottom:12px;}
+  .case p{font-size:14.5px; margin-bottom:8px;}
+  .case p:last-child{margin-bottom:0;}
+  .case .mech-name{color:var(--gold-soft); font-weight:600;}
+
+  .story p{color:var(--ink); font-size:16.5px;}
+
+  .cta-box{
+    background:var(--bg-alt); border:1px solid var(--line); border-radius:2px;
+    padding:24px 20px; margin-top:22px; text-align:center;
+  }
+  .cta-box p{color:var(--ink); margin-bottom:16px;}
+
+  .faq-item{padding:18px 0; border-top:1px solid var(--line);}
+  .faq-item:last-child{border-bottom:1px solid var(--line);}
+  .faq-item h4{font-family:'EB Garamond', serif; font-size:17px; font-weight:600; color:var(--ink); margin-bottom:6px;}
+  .faq-item p{margin-bottom:0; font-size:14.5px;}
+
+  footer{padding:36px 0; text-align:center;}
+  footer p{font-size:13px; color:var(--ink-dim); font-family:'Inter', sans-serif;}
+  footer a{color:var(--gold); text-decoration:none; font-weight:500;}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="tag">The Insight Excavation</div>
+    <h1>Why you're different is already in your content. You just haven't said it yet.</h1>
+
+    <div class="rewrite-block">
+      <div class="arrow-in">what most pages say</div>
+      <div class="strike">"We help coaches and consultants sign more clients."</div>
+      <div class="arrow-in" style="margin-top:12px;">what was already there, unsaid</div>
+      <div class="revealed">"<span class="found">It's not that you don't have leads. It's that you're pitching blind.</span>"</div>
+    </div>
+
+    <p>Most sales pages describe the offer. The ones that convert defend the one thing that already makes you different.</p>
+    <p>That's the same work behind four unsolicited rewrites of real coaches' and consultants' pages.</p>
+
+    <a href="https://calendly.com/king_it/15-min-consultation" class="btn">Book the Free Consultation →</a>
+  </section>
+
+  <!-- THIS IS FOR YOU IF -->
+  <section>
+    <div class="tag">This Is For You If</div>
+    <h2>Sound familiar?</h2>
+    <ul class="bullets">
+      <li><span class="mark">→</span>You have a sales page that looks professional but still sounds like every other coach in your niche</li>
+      <li><span class="mark">→</span>You've explained your offer clearly and people still ask "so how is this different?"</li>
+      <li><span class="mark">→</span>Your content already contains the real differentiator, but your page never uses it</li>
+      <li><span class="mark">→</span>You're tired of polished copy that lists features instead of making a case only you can make</li>
+      <li><span class="mark">→</span>You want a page built around something true and specific to you, not poured into a template</li>
+    </ul>
+  </section>
+
+  <!-- MECHANISM -->
+  <section>
+    <div class="tag">How This Works</div>
+    <h2>Most sales page copywriters start with a template.</h2>
+    <p>They take your offer, your testimonials, and your story, then pour them into a formula that already exists. The page ends up polished, professional, and indistinguishable from every other coach or consultant in your space.</p>
+    <p>That's why most pages describe the offer clearly but never make the reader feel why you're different.</p>
+    <div class="mechanism-box">
+      <div class="tag" style="margin-bottom:8px;">The Method</div>
+      <h3>The Insight Excavation</h3>
+      <p>I dig through your actual content, posts, transcripts, and client stories until I find the one counterintuitive idea you already emphasize but have never named or organized. Then I pressure test it until it's precise enough to own, and build the entire sales page around emphasizing that single insight.</p>
+      <p>The differentiator isn't invented. It's excavated and proven, then put at the center of the page.</p>
+    </div>
+  </section>
+
+  <!-- PROOF: FOUR CASES -->
+  <section>
+    <div class="tag">The Work, Not a Claim</div>
+    <h2>Four rewrites. Four different digs.</h2>
+    <p>These are unsolicited rewrites I wrote to show my process. None were commissioned or paid for.</p>
+
+    <div class="case">
+      <div class="case-num">Case 01</div>
+      <h4>Ajani Jacobs-El</h4>
+      <div class="niche">Life insurance recruiting · Everbe Financial</div>
+      <p>Heavy personal proof and lifestyle, but no named mechanism. Readers had to trust him, not a process.</p>
+      <p>Named <span class="mech-name">The Financial Diagnosis Call</span> (qualify-first system pulled from his own video line). Six naming attempts to make it precise enough to own.</p>
+    </div>
+
+    <div class="case">
+      <div class="case-num">Case 02</div>
+      <h4>Ryan Keip</h4>
+      <div class="niche">Sales & personal development coaching · Ultra Revival</div>
+      <p>Page opened on redemption (alcohol, faith, fitness) that built trust but never linked it to closing deals or showed a system.</p>
+      <p>Named <span class="mech-name">The Vehicle First Protocol</span> after four attempts: rebuild the human first, because tips fail in the wrong vehicle.</p>
+    </div>
+
+    <div class="case">
+      <div class="case-num">Case 03</div>
+      <h4>Brilliant Matlala</h4>
+      <div class="niche">High-ticket sales coaching</div>
+      <p>Page jumped straight into a framework with no story and no context.</p>
+      <p>Found the conversion gap already sitting in his numbers (1-in-200 cold vs 1-in-5 warm) and the three-step call structure he was teaching but never named. Named them <span class="mech-name">The Conversion Gap Protocol</span> and <span class="mech-name">The Earned Pitch Sequence</span>.</p>
+    </div>
+
+    <div class="case">
+      <div class="case-num">Case 04</div>
+      <h4>Collin Rutherford</h4>
+      <div class="niche">FounderBrands</div>
+      <p>Site was already strong. Real testimonials, real numbers, professional design. The gap was a generic headline and a four-step process that had never been named.</p>
+      <p>Found the sequence reversal already in his content, trust built before the outreach, and named it <span class="mech-name">The Pre-Sold Engine</span>. Surgical rewrite, not a full rebuild.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story">
+    <div class="tag">My Story</div>
+    <h2>Every road led back to writing.</h2>
+    <p>I tried the usual paths first. Some made money. None of them stuck. Writing was the constant.</p>
+    <p>I got serious about sales pages the only way I could, self-taught, phone only, no laptop, no formal course. I built my own training around real pages instead of theory, finding what was broken, finding what the person was already saying but had never named.</p>
+    <p>That work produced four full rewrites for coaches and consultants. In each one, the differentiator was already sitting in their content. It just hadn't been organized or defended on the page.</p>
+    <p>That process is the offer.</p>
+  </section>
+
+  <!-- FIRST CTA -->
+  <section>
+    <div class="cta-box" id="book">
+      <p>You've seen the process and the four rewrites. On the free consultation we look at your current page and your content. I'll show you where the differentiator is already sitting and what it would take to put it at the center of the page.</p>
+      <a href="https://calendly.com/king_it/15-min-consultation" class="btn">Book the Free Consultation →</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="tag">Before You Book</div>
+    <h2>Questions worth asking.</h2>
+
+    <div class="faq-item">
+      <h4>You don't have paying clients yet. Why should I trust you with mine?</h4>
+      <p>Because the work is visible. Four full rewrites already done for coaches and consultants. You can see the process and the mechanism names above, and I can share the full rewrites on request. I'm not asking you to trust a claim. I'm asking you to look at the work.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>What actually happens on the free consultation?</h4>
+      <p>We look at your current page and your content. I show you where the differentiator is already sitting but isn't being used. You leave with a clear read on what's missing and whether a full rewrite or a surgical fix makes sense. No pitch pressure. If it's not a fit, I'll say so.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>How long does a rewrite take?</h4>
+      <p>Most full rewrites take one to two weeks once we start. Lighter, surgical work is faster. Timeline depends on how much of your content and materials are ready.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Do you only work with certain niches?</h4>
+      <p>I've worked across coaches, consultants, agencies, and recruiters. The process is the same: there has to be real content to excavate and a page that isn't converting. The specific niche matters less than whether the differentiator is already sitting in the material.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>What if my page doesn't need a full rebuild?</h4>
+      <p>Then we don't do one. Some pages only need a sharper headline, a named mechanism, and tighter proof. I scale the work to what's actually required. No forced rebuilds.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Is the consultation actually free?</h4>
+      <p>Yes. No credit card. No upsell pressure on the call. You book, we look at the page together, and you decide what, if anything, happens next.</p>
+    </div>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section style="border-bottom:none;">
+    <h2>Why you're different is already in your content.</h2>
+    <p>If the page still hasn't said it, book the call. We'll look at the work together and decide the next step.</p>
+    <a href="https://calendly.com/king_it/15-min-consultation" class="btn">Book the Free Consultation →</a>
+  </section>
+
+  <footer>
+    <p>I document the full process of building this agency from scratch in my newsletter.<br>Follow the build: <a href="https://kingitchronicles.beehiiv.com">kingitchronicles.beehiiv.com</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
